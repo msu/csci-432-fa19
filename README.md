@@ -325,6 +325,17 @@ Each week, we assign:
 
 ### Week 15 (2 December)
 - **Video Presentation Week**
+- group 1 and 10: https://youtu.be/74tzwEzLxiQ
+- group 2: https://www.youtube.com/watch?v=shGO7FmmfOs&feature=youtu.be
+- group 4: attached
+- group 5: https://www.youtube.com/watch?v=rA2uR0s66Cg&feature=youtu.be
+- group 6: https://www.youtube.com/watch?v=tp3qVe7H-Wc&feature=youtu.be
+- group 7: https://www.youtube.com/watch?v=X4fggkhG54Q&feature=youtu.be
+- group 8: https://drive.google.com/file/d/1V-9pR4-GvOrjmQ1-2Nw1QCz2-WzCOa6M/view
+- group 9: attached
+- group 11: https://www.youtube.com/watch?v=A1J6g1kiLyE&feature=youtu.be
+- group 12: https://youtu.be/6Jc5RLOPTEE
+- group 13: https://youtu.be/qFD-ErR1erQ
 
 ### Finals Week
 - Peer Feedback and Self-Assessment (Required Attendance)
